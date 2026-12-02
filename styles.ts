@@ -1,0 +1,28 @@
+import { StyleSheet } from "react-native";
+export const styles = StyleSheet.create({
+  page:{flexGrow:1,backgroundColor:"#090909",padding:24,paddingTop:58,gap:18},
+  authWrap:{flexGrow:1,justifyContent:"center",backgroundColor:"#090909",padding:24,gap:18},
+  center:{flex:1,backgroundColor:"#090909",alignItems:"center",justifyContent:"center",gap:18},
+  brand:{color:"#E0BD73",fontSize:28,fontWeight:"800",letterSpacing:4,textAlign:"center"},
+  brandSmall:{color:"#E0BD73",fontSize:19,fontWeight:"800",letterSpacing:3},
+  tagline:{color:"#9A8358",fontSize:10,letterSpacing:3,textAlign:"center"},
+  heading:{color:"#F6F1E7",fontSize:25,fontWeight:"700"},
+  muted:{color:"#A8A39A",fontSize:14,lineHeight:21},
+  panel:{backgroundColor:"#151515",borderColor:"#3A3020",borderWidth:1,borderRadius:20,padding:22,gap:15},
+  input:{backgroundColor:"#1C1C1C",borderWidth:1,borderColor:"#393329",borderRadius:12,padding:15,color:"#FFF",fontSize:16},
+  goldButton:{backgroundColor:"#C9A45C",padding:16,borderRadius:12,alignItems:"center",marginTop:4},
+  goldButtonText:{color:"#111",fontWeight:"800",letterSpacing:1},
+  outlineButton:{borderWidth:1,borderColor:"#C9A45C",padding:15,borderRadius:12,alignItems:"center"},
+  outlineText:{color:"#E0BD73",fontWeight:"700"},
+  footnote:{color:"#777064",fontSize:12,textAlign:"center",lineHeight:18},
+  top:{flexDirection:"row",justifyContent:"space-between",alignItems:"center"},
+  goldLink:{color:"#E0BD73",fontWeight:"700"},
+  hero:{backgroundColor:"#15130F",borderWidth:1,borderColor:"#80683D",borderRadius:22,padding:24,minHeight:280,justifyContent:"center",gap:18},
+  eyebrow:{color:"#C9A45C",fontSize:11,fontWeight:"800",letterSpacing:3},
+  quote:{color:"#F6F1E7",fontSize:27,lineHeight:38,fontWeight:"600"},
+  author:{color:"#B9A77F",fontSize:14},
+  goldLine:{color:"#C9A45C",fontSize:10,letterSpacing:4,fontWeight:"800"},
+  sectionTitle:{color:"#F6F1E7",fontSize:19,fontWeight:"700",marginTop:12},
+  quoteRow:{borderBottomWidth:1,borderBottomColor:"#29251E",paddingVertical:14,gap:8},
+  quoteList:{color:"#EEE8DC",fontSize:16,lineHeight:24}
+});

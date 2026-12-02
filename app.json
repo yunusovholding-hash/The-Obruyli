@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "The Obruyli",
+    "slug": "the-obruyli",
+    "scheme": "theobruyli",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      ["expo-notifications", {"icon": "./assets/notification-icon.png", "color": "#C9A45C"}]
+    ],
+    "ios": {"supportsTablet": true, "bundleIdentifier": "uz.theobruyli.app"},
+    "android": {"package": "uz.theobruyli.app"}
+  }
+}
